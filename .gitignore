@@ -1,0 +1,16 @@
+/vendor/
+/node_modules/
+composer.lock
+package-lock.json
+.phpunit.result.cache
+.env
+.env.backup
+.env.production
+.DS_Store
+Thumbs.db
+*.log
+*.cache
+/storage/*.key
+/.idea
+/.vscode
+/.vagrant
